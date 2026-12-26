@@ -1,0 +1,6 @@
+{
+  "name": "Arise AI",
+  "description": "Lekki osobisty asystent AI na telefon Samsung S24 Ultra i desktop z chmurową pamięcią, wiedzą z internetu, obsługą wszystkich języków świata i awatarem w stylu dark fantasy manhwa.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
